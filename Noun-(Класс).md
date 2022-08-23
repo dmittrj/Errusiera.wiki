@@ -17,3 +17,5 @@ _Класс Noun позволяет управлять словом как су�
 > `Noun table("Стол", Cases::Nominative, Number::Singular);`   
 > `table.change_case(Cases::Genetive)` // Стола  
 > `table.change_case(Cases::Dative)` // Столу
+
+Функция возвращает строку с изменённым словом, а также изменяет слово внутри своего объекта
