@@ -11,3 +11,9 @@ _Класс Noun позволяет управлять словом как су�
 Меняет падеж имени существительного. Требуется, чтобы у слова был указан его падеж
 
 > `<имя объекта>.change_case(Cases::<падеж>)`
+
+> Например:
+>
+> `Noun table("Стол", Cases::Nominative, Number::Singular);`   
+> `table.change_case(Cases::Genetive)` // Стола  
+> `table.change_case(Cases::Dative)` // Столу
