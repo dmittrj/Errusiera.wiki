@@ -15,8 +15,8 @@ _Класс Noun позволяет управлять словом как су�
 > Например:
 >
 > `Noun table("Стол", Cases::Nominative, Number::Singular);`   
-> `table.change_case(Cases::Genetive)` // Стола  
-> `table.change_case(Cases::Dative)` // Столу
+> `table.change_case(Cases::Genetive);` // Стола  
+> `table.change_case(Cases::Dative);` // Столу
 
 Функция возвращает строку с изменённым словом, а также изменяет слово внутри своего объекта
 
@@ -29,6 +29,34 @@ _Класс Noun позволяет управлять словом как су�
 > Например:
 >
 > `Noun table("Стол", Cases::Nominative, Number::Singular);`   
-> `table.change_number(Number::Plural)` // Столы  
+> `table.change_number(Number::Plural);` // Столы  
 
 Функция возвращает строку с изменённым словом, а также изменяет слово внутри своего объекта
+
+
+### 3. serialize(void)
+Сериализует объект, то есть конвертирует его в строку (std::string) в формате JSON
+
+> `<имя объекта>.serialize()`
+
+> Например:
+>
+> `using namespace std;`  
+> `Noun computer("Компьютера", Cases::Genetive, Number::Singular);`   
+> `string serialized_object = computer.serialize();`  
+
+Функция возвращает строку в формате JSON
+
+
+### 4. deserialize(string)
+Десериализует строку формата JSON, то есть конвертирует её в объект типа Noun
+
+> `<переменная типа Noun> = Noun::deserialize(<переменная типа std::string>)`
+
+> Например:
+>
+> `using namespace std;`  
+> `string cow_string = "{\"word\":\"Корова\",\"word_case\":\"Nominative\",\"word_number\":\"Singular\",\"word_nominative\":\"Корова\"}";`  
+> `Noun cow = Noun::deserialize(cow_string);`   
+
+Функция возвращает строку в формате JSON
