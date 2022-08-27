@@ -59,4 +59,4 @@ _Класс Noun позволяет управлять словом как су�
 > `string cow_string = "{\"word\":\"Корова\",\"word_case\":\"Nominative\",\"word_number\":\"Singular\",\"word_nominative\":\"Корова\"}";`  
 > `Noun cow = Noun::deserialize(cow_string);`   
 
-Функция возвращает строку в формате JSON
+Функция возвращает объект класса Noun с параметрами сериализованного объекта
