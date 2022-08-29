@@ -10,3 +10,8 @@ Errusiera — библиотека для C++ и C#, которая поможе
 
 ### Классы
 * [Noun / Существительное](https://github.com/dmittrj/Errusiera/wiki/Noun-(%D0%9A%D0%BB%D0%B0%D1%81%D1%81))
+* [Adjective / Прилагательное](https://github.com/dmittrj/Errusiera/wiki/Adjective-(%D0%9A%D0%BB%D0%B0%D1%81%D1%81))
+
+### Для разработчиков
+* [Noun — инструкции](https://github.com/dmittrj/Errusiera/wiki/Noun-(%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8))
+* [Adjective — инструкции](https://github.com/dmittrj/Errusiera/wiki/Adjective-(%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8))
